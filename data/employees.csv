@@ -1,0 +1,11 @@
+EmployeeID,Name,Department,Age,Gender,Salary,Experience,City,JoiningDate,Performance
+101,Rahul,IT,25,Male,45000,2,Pune,2022-01-15,4
+102,Priya,HR,30,Female,55000,5,Mumbai,2020-06-20,5
+103,Amit,Finance,28,Male,50000,3,Nashik,2021-03-12,3
+104,Neha,IT,26,Female,48000,2,Pune,2022-07-18,4
+105,Rohan,Sales,35,Male,65000,8,Delhi,2018-11-25,5
+106,Sneha,HR,29,Female,53000,4,Mumbai,2021-05-11,4
+107,Karan,Finance,31,Male,60000,6,Pune,2019-09-09,5
+108,Anjali,IT,24,Female,42000,1,Nagpur,2023-01-10,3
+109,Vikas,Sales,38,Male,70000,10,Delhi,2016-08-17,5
+110,Pooja,HR,27,Female,51000,3,Pune,2022-02-05,4
